@@ -1,7 +1,5 @@
-The wiki lives in a separate repo (`<project>.wiki.git`). Below are all 18 pages, ready to commit. Publish steps at the end.
-
 <!-- Home.md -->
-# CMS Provider Enrollment Analytics — Wiki
+# CMS Provider Enrollment Analytics - Wiki
 
 An end-to-end analytics engineering project on dbt and DuckDB. It discovers every dataset
 CMS publishes under the **Provider Enrollment** topic, ingests each on its native refresh
